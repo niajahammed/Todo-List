@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <p>Todo list</p>
+
+    <div class="css-todo-input-grid">
+      <input type="text" placeholder="todo name" class="js-name-input css-name-input">
+
+      <input type="date" class="js-due-date-input css-due-date-input">
+
+      <button onclick="
+        addTodo();
+      " class="css-add-button">
+        Add
+      </button>
+    </div>
+
+    <div class="js-todo-list css-todo-grid"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
