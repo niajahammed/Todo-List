@@ -49,6 +49,7 @@ function addTodo () {
     dueDate
   });
   inputElement.value = '';
+  dateInputElement.value = '';
 
   renderTodoList();
 }

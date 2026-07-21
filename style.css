@@ -1,38 +1,44 @@
 body {
-        font-family: Arial;
-      }
+  font-family: Arial;
+}
 
-      .css-todo-grid, .css-todo-input-grid {
-        display: grid;
-        grid-template-columns: 200px 150px 100px;
-        column-gap: 20px;
-        row-gap: 10px;
-        align-items: center;
-      }
+.css-title {
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 0;
+}
 
-      .css-todo-input-grid {
-        margin-bottom: 10px;
-        align-items: stretch;
-      }
+.css-todo-grid, .css-todo-input-grid {
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 20px;
+  row-gap: 10px;
+  align-items: center;
+}
 
-      .css-name-input, .css-due-date-input {
-        font-size: 15px;
-        padding: 6px;
-      }
+.css-todo-input-grid {
+  margin-bottom: 10px;
+  align-items: stretch;
+}
 
-      .css-add-button {
-        border: none;
-        background-color: green;
-        color: white;
-        font-size: 15px;
-        cursor: pointer;
-      }
+.css-name-input, .css-due-date-input {
+  font-size: 15px;
+  padding: 6px;
+}
 
-      .css-delete-button {
-        border: none;
-        background-color: red;
-        color: white;
-        padding: 6px;
-        font-size: 15px;
-        cursor: pointer;
-      }
+.css-add-button {
+  border: none;
+  background-color: green;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.css-delete-button {
+  border: none;
+  background-color: red;
+  color: white;
+  padding: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
