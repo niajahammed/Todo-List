@@ -16,7 +16,7 @@ function renderTodoList () {
         renderTodoList();
         localStorage.setItem('todoList', JSON.stringify(todoList));
       " class="css-delete-button">
-        Delete
+        DELETE
       </button>
     `;
     todoListHtml += html;
