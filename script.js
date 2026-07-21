@@ -1,4 +1,4 @@
-const todoList = [];
+const todoList = JSON.parse(localStorage.getItem('todoList')) || [];
 
 renderTodoList();
 
@@ -6,11 +6,6 @@ function renderTodoList () {
   let todoListHtml = '';
 
   todoList.forEach(function (todoObject, index) {
-
-    // const name = todoObject.name;
-    // const dueDate = todoObject.dueDate;
-
-    // alternative :
     const { name, dueDate } = todoObject;
 
     const html = `
@@ -19,6 +14,7 @@ function renderTodoList () {
       <button onclick="
         todoList.splice(${index}, 1);
         renderTodoList();
+        localStorage.setItem('todoList', JSON.stringify(todoList));
       " class="css-delete-button">
         Delete
       </button>
@@ -36,20 +32,18 @@ function addTodo () {
   const dateInputElement = document.querySelector('.js-due-date-input');
   const dueDate = dateInputElement.value;
 
-  if (name === '' && dueDate === '') {
+  if (name === '' || dueDate === '') {
     return;
   }
 
   todoList.push({
-    // name: name,
-    // dueDate: dueDate
-
-    // alternative :
     name,
     dueDate
   });
   inputElement.value = '';
   dateInputElement.value = '';
+
+  localStorage.setItem('todoList', JSON.stringify(todoList));
 
   renderTodoList();
 }

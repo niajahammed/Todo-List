@@ -5,7 +5,8 @@ body {
 .css-title {
   font-size: 25px;
   font-weight: bold;
-  margin-top: 0;
+  margin: 0;
+  margin-bottom: 10px;
 }
 
 .css-todo-grid, .css-todo-input-grid {
